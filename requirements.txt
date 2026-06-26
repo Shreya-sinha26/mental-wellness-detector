@@ -1,0 +1,5 @@
+streamlit
+nltk
+textblob
+vaderSentiment
+pandas
